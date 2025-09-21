@@ -1,0 +1,9 @@
+pdfplumber~=0.11.7
+python-docx
+beautifulsoup4
+langchain
+tiktoken
+numpy
+tqdm
+sentence-transformers
+faiss-cpu
