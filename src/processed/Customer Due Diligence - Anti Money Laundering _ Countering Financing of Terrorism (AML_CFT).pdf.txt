@@ -1,0 +1,231 @@
+[CHUNK 1]
+9/22/25, 1:15 PM Customer Due Diligence - Anti Money Laundering / Countering Financing of Terrorism (AML/CFT)
+AML/CFT Requirements
+ AML/CFT Requirements Customer Due Diligence
+Customer Due Diligence
+Are you a Reporting
+Institution?
+Preventive measures for
+reporting institutions CDD is the process of identifying and verifying the identity of your customer.
+A reporting institution must be satisfied that the customers are whom they
+Are you a Reporting
+say they are. This includes knowing:
+Institution?
+a. the identity of the customer*
+Customer Due
+b. the identity of beneficial owner i.e. people behind the transaction
+Diligence
+c. the identity of person conducting transaction if the transaction is done
+on behalf of someone else or the person you dealing with is
+What is customer due
+a representative appointed by a legal person
+diligence (CDD)?
+d. the purpose i.e. why the transaction is undertaken
+Why do CDD?
+Please refer to AML/CFT and TFS for FIs and AML/CFT and TFS for DNFBPs
+
+[CHUNK 2]
+a representative appointed by a legal person
+diligence (CDD)?
+d. the purpose i.e. why the transaction is undertaken
+Why do CDD?
+Please refer to AML/CFT and TFS for FIs and AML/CFT and TFS for DNFBPs
+When to conduct CDD?
+and NBFIs Policy Documents for definition of ‘customer’.
+What information is
+required?
+Who is a beneficial owner (BO)? 
+How to verify customers’
+identity?
+To identify all the above, the RI must collect certain information from your
+Higher risk situations
+customers. The information needed will depend on the type of customer on-
+When to do enhanced boarded.
+CDD?
+After identifying (collecting information on) customers, the RI must also
+What is on-going CDD? verify the person and the information provided through reliable and
+independent sources whether physical documents or electronic data, and
+Sanctions Related to keep records of such documents or process.
+TF, PF and Other
+For more information on how to ascertain beneficial owner please refer to the
+Sanctions
+
+[CHUNK 3]
+Sanctions Related to keep records of such documents or process.
+TF, PF and Other
+For more information on how to ascertain beneficial owner please refer to the
+Sanctions
+Guidance on Beneficial Owner.
+What is Targeted
+ 
+Financial Sanctions
+(TFS)?
+https://amlcft.bnm.gov.my/customer-due-diligence 1/4
+9/22/25, 1:15 PM Customer Due Diligence - Anti Money Laundering / Countering Financing of Terrorism (AML/CFT)
+To confirm the identity of customers. Be certain who the RI is dealing
+Obligations related to
+Terrorism Financing (TF) with and ensure that the RI is not dealing with listed entities/ persons
+and Proliferation under the TFS regime (see ‘screening’ for more information on this).
+Financing (PF)
+To enable risk profiling of customers. CDD ensures the RI has the
+required information to profile customers and assess the money
+I found a positive match.
+What do I do? laundering/terrorism financing (ML/TF) risk the customer may pose to
+your business or organisation.
+Where can I find the
+
+[CHUNK 4]
+I found a positive match.
+What do I do? laundering/terrorism financing (ML/TF) risk the customer may pose to
+your business or organisation.
+Where can I find the
+To prevent abuse by criminals. Criminals sometimes use proxies or
+sanctions lists?
+appoint another person to conduct transactions on their behalf. This
+When do I conduct helps shield their own identity. Without proper CDD, the RI may
+screening on customers?
+unwittingly be helping a criminal launder money or financing terrorism
+To assist law enforcement agencies. The CDD information that the RI
+My name is on the
+sanctions list. What do I collects may be vital for law enforcement agencies in undertaking an
+do?
+investigation, especially on persons-of-interest or anyone related to them.
+Record Keeping
+Why is record keeping
+If you are a reporting institution, you will need to conduct CDD when:
+important?
+establishing business relationship with a new customer;
+What documents do I
+
+[CHUNK 5]
+Record Keeping
+Why is record keeping
+If you are a reporting institution, you will need to conduct CDD when:
+important?
+establishing business relationship with a new customer;
+What documents do I
+carrying out any transaction (including occasional or one-off
+keep?
+transactions) involving the circumstances or an amount as specified;
+How long do I need to having any suspicion of ML/TF, regardless of amount or thresholds;
+keep the records?
+there is doubt the accuracy and adequacy of information previously
+obtained from the customer; or
+Reporting to Bank
+any other condition that the competent authority may specify
+Negara Malaysia
+Reporting obligations to
+Bank Negara Malaysia
+(BNM)
+The information to be collected varies, depending on the type of the
+Application for disclosure
+customer, and the ML/TF risk posed by them.
+of STR, CTR or related
+information
+Standard CDD 
+Appointing a
+Compliance Officer
+Simplified CDD (for lower risk situations) 
+Who is a Compliance
+Officer (CO)?
+
+[CHUNK 6]
+of STR, CTR or related
+information
+Standard CDD 
+Appointing a
+Compliance Officer
+Simplified CDD (for lower risk situations) 
+Who is a Compliance
+Officer (CO)?
+Notifying BNM of the
+appointment
+The role of a compliance Once you have the required information, you will need to verify the
+officer
+information against reliable and independent documentation, electronic data
+or any other measures that are necessary. You may verify the information
+Who can be a
+compliance officer? through commercial or public databases.
+The documents you need for the verification will depend on the type of
+Penalties for Non-
+customer. You also need to determine the extent of verification method that
+Compliance
+fits the customer’s ML/TF risk. Most importantly, you must be satisfied with
+the authenticity or accuracy of the information you use to verify the identity of
+the customer, the beneficial owner or the person conducting the transaction.
+Frequently Asked
+
+[CHUNK 7]
+the authenticity or accuracy of the information you use to verify the identity of
+the customer, the beneficial owner or the person conducting the transaction.
+Frequently Asked
+Questions (FAQs) For customer types other than individuals, you may refer to the policy
+ 
+documents to find out the acceptable form of documents or methods you
+may use to verify your customer’s identity.
+https://amlcft.bnm.gov.my/customer-due-diligence 2/4
+9/22/25, 1:15 PM Customer Due Diligence - Anti Money Laundering / Countering Financing of Terrorism (AML/CFT)
+CDD helps the RI to risk profile customers. Different customers pose different
+ML/TF risks to the RI and business. Below are examples of when a customer’s
+background may pose higher risks
+customer or the transaction involves one or more PEP
+customer or the transaction involves one or more parties from higher risk
+countries/ jurisdictions (HRJs)
+Who is a PEP? 
+What are Higher Risk Jurisdictions? 
+
+[CHUNK 8]
+customer or the transaction involves one or more parties from higher risk
+countries/ jurisdictions (HRJs)
+Who is a PEP? 
+What are Higher Risk Jurisdictions? 
+Enhanced CDD applies to customers who the RI have assessed as higher risk
+(from the ML/TF perspective) or when the customer (or the customer’s
+beneficial owner) is a foreign politically exposed person (PEP).
+Enhanced CDD means that the RI will need to conduct extra measures due to
+the heightened ML/TF risk from that customer, including:
+Finding out the customer’s and beneficial owners’ source of wealth or
+source of funds (if the customer is a PEP, both are required)
+Finding out additional information on the customer
+Getting the senior management’s approval before engaging further with
+that customer
+On an on-going basis, monitoring the customer’s transaction. This should
+be done more frequently or in more detail than other customers who are
+lower risk
+For a more detailed description of enhanced CDD, please refer to the policy
+
+[CHUNK 9]
+be done more frequently or in more detail than other customers who are
+lower risk
+For a more detailed description of enhanced CDD, please refer to the policy
+documents.
+For Financial Institutions
+For DNFBPs and Non-Bank Financial Institutions
+On-going due diligence applies whenever the reporting institutions has on-
+going business relationship with the customer (customers maintaining an
+account, repeated customers, membership programme etc.). There are two
+main things that the RI needs to do for on-going due diligence:
+1. Scrutinise or monitor the customer transactions through-out the course
+of the relationship to ensure that the transactions conducted are
+consistent with the knowledge of the customer, their business and risk
+profile, including where necessary, the source of funds used for the
+transaction. The frequency of the transaction monitoring should be
+commensurate with the customer’s and transaction’s ML/TF risk level.
+ 
+
+[CHUNK 10]
+transaction. The frequency of the transaction monitoring should be
+commensurate with the customer’s and transaction’s ML/TF risk level.
+ 
+2. to ensure all CDD information including CDD documents is kept up-to-
+date and relevant.
+https://amlcft.bnm.gov.my/customer-due-diligence 3/4
+9/22/25, 1:15 PM Customer Due Diligence - Anti Money Laundering / Countering Financing of Terrorism (AML/CFT)
+For a more detailed description of on-going CDD, please refer to the policy
+documents applicable to the respective sectors.
+For Financial Institutions
+For DNFBPs and Non-Bank Financial Institutions
+Site | Terms of | Privacy | Security | Disclaimer © Bank Negara Malaysia. 2022. All
+Map Use Statement Policy Rights Reserved
+https://amlcft.bnm.gov.my/customer-due-diligence 4/4
+
