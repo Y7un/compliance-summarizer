@@ -25,19 +25,23 @@ The **Compliance Summarizer** is a semantic search and summarization tool that h
 ---
 
 ## 📂 Project Structure
+```
+
 compliance-summarizer/
 │
 ├── index/
-│ ├── faiss_index.index # FAISS vector index
-│ ├── faiss_metadata.json # Metadata mapping index IDs → text chunks
+│   ├── faiss\_index.index          # FAISS vector index
+│   ├── faiss\_metadata.json        # Metadata mapping index IDs → text chunks
 │
 ├── src/
-│ ├── summarizer.py # Core summarization script (CLI)
-│ ├── app.py # Streamlit web app
+│   ├── summarizer.py              # Core summarization script (CLI)
+│   ├── app.py                     # Streamlit web app
 │
-├── venv/ # Virtual environment (ignored in git)
-├── requirements.txt # Python dependencies
-└── README.md # Project documentation
+├── venv/                          # Virtual environment (ignored in git)
+├── requirements.txt               # Python dependencies
+└── README.md                      # Project documentation
+
+````
 
 ---
 
@@ -47,68 +51,84 @@ compliance-summarizer/
 ```bash
 git clone https://github.com/your-username/compliance-summarizer.git
 cd compliance-summarizer
-2️⃣ Create a virtual environment
-bash
-Copy code
+````
+
+### 2️⃣ Create a virtual environment
+
+```bash
 python -m venv venv
 source venv/bin/activate   # On Linux/Mac
 venv\Scripts\activate      # On Windows
-3️⃣ Install dependencies
-bash
-Copy code
+```
+
+### 3️⃣ Install dependencies
+
+```bash
 pip install -r requirements.txt
-▶️ Usage
-Command Line
+```
+
+---
+
+## ▶️ Usage
+
+### **Command Line**
+
 Run summarizer directly:
 
-bash
-Copy code
+```bash
 python src/summarizer.py
-Streamlit App
+```
+
+### **Streamlit App**
+
 Launch the web interface:
 
-bash
-Copy code
+```bash
 streamlit run src/app.py
+```
+
 Then open the app in your browser:
 
-Local: http://localhost:8501
+* Local: [http://localhost:8501](http://localhost:8501)
+* Network: `http://<your-ip>:8501`
 
-Network: http://<your-ip>:8501
+---
 
-🖼️ Example
-Query:
+## 🖼️ Example
 
-kotlin
-Copy code
+**Query**:
+
+```
 What are the compliance requirements for data retention?
-Retrieved Chunks:
+```
 
-"Data must be retained for 7 years under financial regulation X..."
+**Retrieved Chunks**:
 
-"Retention policies differ by jurisdiction but minimum periods apply..."
+* "Data must be retained for 7 years under financial regulation X..."
+* "Retention policies differ by jurisdiction but minimum periods apply..."
 
-Generated Summary:
+**Generated Summary**:
 
-pgsql
-Copy code
+```
 Organizations must retain data for at least 7 years to comply with financial regulations, with retention policies varying across jurisdictions.
-📚 Tech Stack
-FAISS → Vector similarity search
+```
 
-SentenceTransformers → Embedding model (all-MiniLM-L6-v2)
+---
 
-Hugging Face Transformers → Flan-T5 summarizer
+## 📚 Tech Stack
 
-PyTorch → Model execution
+* [FAISS](https://github.com/facebookresearch/faiss) → Vector similarity search
+* [SentenceTransformers](https://www.sbert.net/) → Embedding model (`all-MiniLM-L6-v2`)
+* [Hugging Face Transformers](https://huggingface.co/) → Flan-T5 summarizer
+* [PyTorch](https://pytorch.org/) → Model execution
+* [Streamlit](https://streamlit.io/) → Web UI
 
-Streamlit → Web UI
+---
 
-🛠️ Future Improvements
-📂 Upload & re-index documents directly from the UI.
+## 🛠️ Future Improvements
 
-🔧 Support larger models (flan-t5-base / flan-t5-large).
+* 📂 Upload & re-index documents directly from the UI.
+* 🔧 Support larger models (`flan-t5-base` / `flan-t5-large`).
+* ✨ Highlight retrieved text within original documents.
+* 🐳 Dockerize for deployment.
 
-✨ Highlight retrieved text within original documents.
-
-🐳 Dockerize for deployment.
