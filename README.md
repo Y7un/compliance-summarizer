@@ -1,100 +1,114 @@
+# 📝 Compliance Summarizer (FAISS + Flan-T5 + Streamlit)
 
-# 🏦 Compliance Summarizer (GenAI Project)
+## 📌 Overview
+The **Compliance Summarizer** is a semantic search and summarization tool that helps users query compliance-related documents. It combines **FAISS** for similarity search, **SentenceTransformers** for embeddings, and **Flan-T5** for abstractive summarization, all wrapped in a **Streamlit** web interface.  
 
-This project demonstrates how to build a **GenAI-powered compliance summarizer**.  
-It ingests long regulatory and compliance documents, splits them into smaller chunks,  
-creates embeddings, and stores them in a **FAISS vector index** for semantic search.  
+---
+
+## ⚙️ Features
+- 🔍 **Semantic Search**: Retrieve the most relevant text chunks using FAISS.  
+- 🤖 **Summarization**: Generate concise summaries with Google’s **Flan-T5**.  
+- ⚡ **Fast Retrieval**: Uses prebuilt embeddings and FAISS for efficient search.  
+- 🌐 **Streamlit UI**: Clean, interactive interface to query and view results.  
+- 📊 **Scoring**: Shows similarity scores for each retrieved chunk.  
+
+---
+
+## 🏗️ Architecture
+1. **User Input**: Enter a query in Streamlit.  
+2. **Embedding**: Query embedded via `SentenceTransformer(all-MiniLM-L6-v2)`.  
+3. **Similarity Search**: FAISS retrieves top-k most relevant text chunks.  
+4. **Concatenation**: Retrieved chunks combined into one context.  
+5. **Summarization**: Flan-T5 generates a concise human-readable summary.  
+6. **Output**: Streamlit displays retrieved chunks with scores + summary.  
 
 ---
 
 ## 📂 Project Structure
-
-```
-
 compliance-summarizer/
-├── data/                  # raw compliance documents (ignored in Git)
+│
+├── index/
+│ ├── faiss_index.index # FAISS vector index
+│ ├── faiss_metadata.json # Metadata mapping index IDs → text chunks
+│
 ├── src/
-│   ├── processed/         # chunked documents
-│   ├── ingest\_docs.py     # Task 1: ingestion + chunking
-│   └── embed\_and\_index.py # Task 2: embeddings + FAISS index + query
-├── index/                 # FAISS index + metadata
-├── requirements.txt
-├── README.md
-└── .gitignore
-
-````
+│ ├── summarizer.py # Core summarization script (CLI)
+│ ├── app.py # Streamlit web app
+│
+├── venv/ # Virtual environment (ignored in git)
+├── requirements.txt # Python dependencies
+└── README.md # Project documentation
 
 ---
 
-## 🚀 Usage
+## 🚀 Installation
 
-### 1. Setup Environment
+### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/<your-username>/compliance-summarizer.git
+git clone https://github.com/your-username/compliance-summarizer.git
 cd compliance-summarizer
-
-# Create virtual environment
+2️⃣ Create a virtual environment
+bash
+Copy code
 python -m venv venv
-# Activate
-venv\Scripts\activate      # Windows
-source venv/bin/activate   # Linux/Mac
-
-# Install dependencies
+source venv/bin/activate   # On Linux/Mac
+venv\Scripts\activate      # On Windows
+3️⃣ Install dependencies
+bash
+Copy code
 pip install -r requirements.txt
-````
+▶️ Usage
+Command Line
+Run summarizer directly:
 
-### 2. Ingest Documents
+bash
+Copy code
+python src/summarizer.py
+Streamlit App
+Launch the web interface:
 
-Place compliance/regulatory documents inside the `data/` folder, then run:
+bash
+Copy code
+streamlit run src/app.py
+Then open the app in your browser:
 
-```bash
-python src/ingest_docs.py
-```
+Local: http://localhost:8501
 
-This generates cleaned and labeled chunks in `src/processed/`.
+Network: http://<your-ip>:8501
 
-### 3. Build Embeddings + FAISS Index
+🖼️ Example
+Query:
 
-```bash
-python src/embed_and_index.py build
-```
+kotlin
+Copy code
+What are the compliance requirements for data retention?
+Retrieved Chunks:
 
-This creates:
+"Data must be retained for 7 years under financial regulation X..."
 
-* `index/faiss_index.index` → FAISS vector index
-* `index/faiss_metadata.json` → metadata mapping chunks to sources
+"Retention policies differ by jurisdiction but minimum periods apply..."
 
-### 4. Query the Index
+Generated Summary:
 
-```bash
-python src/embed_and_index.py query --q "customer due diligence requirements" --k 3
-```
+pgsql
+Copy code
+Organizations must retain data for at least 7 years to comply with financial regulations, with retention policies varying across jurisdictions.
+📚 Tech Stack
+FAISS → Vector similarity search
 
-Returns the top 3 most relevant chunks with document context.
+SentenceTransformers → Embedding model (all-MiniLM-L6-v2)
 
----
+Hugging Face Transformers → Flan-T5 summarizer
 
-## 🛠️ Tech Stack
+PyTorch → Model execution
 
-* **Python 3.10+**
-* **[Sentence-Transformers](https://www.sbert.net/)** → embeddings (`all-MiniLM-L6-v2`)
-* **[FAISS](https://github.com/facebookresearch/faiss)** → vector search
-* **NumPy**, **tqdm** → utilities
+Streamlit → Web UI
 
----
+🛠️ Future Improvements
+📂 Upload & re-index documents directly from the UI.
 
-## 📌 Roadmap
+🔧 Support larger models (flan-t5-base / flan-t5-large).
 
-* [x] **Task 1**: Document ingestion + chunking
-* [x] **Task 2**: Embedding + FAISS index
-* [ ] **Task 3**: Retrieval-Augmented Summarization (RAG)
-* [ ] **Task 4**: Streamlit/Gradio interactive demo
-* [ ] **Task 5**: Deployment (AWS SageMaker / EC2)
+✨ Highlight retrieved text within original documents.
 
----
-
-## 📄 License
-
-MIT License – feel free to reuse and adapt.
-
-
+🐳 Dockerize for deployment.
